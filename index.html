@@ -559,7 +559,7 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                 ]
             },
 
-            physiologie: {
+           physiologie: {
                 nom: "Physiologie", icon: "fa-heartbeat", couleur: "text-pink-500",
                 flashcards: [
                     // CHAPITRE 1 : ADAPTATION AUX MILIEUX SPÉCIFIQUES & THERMORÉGULATION
@@ -600,6 +600,11 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                     { front: "[Ch. 2 - Le Muscle] Action exacte de l'ATP pour détacher la myosine", back: "La fixation d'une nouvelle molécule d'ATP sur la tête de myosine permet de la détacher (dissocier) du site actif de l'actine." },
                     { front: "[Ch. 2 - Le Muscle] Éléments nécessaires au basculement de la myosine", back: "L'énergie issue de l'hydrolyse de l'ATP (via la myosine ATPase), en présence d'ions Mg++ et de transporteurs de phosphate." },
                     { front: "[Ch. 2 - Le Muscle] Que se passe-t-il à la fin de l'influx nerveux ?", back: "Le Ca2+ se retire du filament d'actine, le site actif est de nouveau masqué par la troponine et la tête de myosine se dissocie définitivement." },
+                    // --- NOUVEAUX AJOUTS CH. 2 ---
+                    { front: "[Ch. 2 - Le Muscle] Critères de recrutement des unités motrices", back: "Les unités motrices sont recrutées en fonction de la demande (niveau de force permettant le mouvement) et de leur taille." },
+                    { front: "[Ch. 2 - Le Muscle] Autonomie du stock intracellulaire d'ATP", back: "Le stock intracellulaire d'ATP est très faible et ne permet qu'une contraction de très faible durée (2 à 3 secondes)." },
+                    { front: "[Ch. 2 - Le Muscle] Baisse maximale de l'ATP intracellulaire à l'effort", back: "La concentration intracellulaire en ATP diminue au maximum de 50 % après un exercice, aussi intense soit-il." },
+                    { front: "[Ch. 2 - Le Muscle] Principe de la re-synthèse (phosphorylation) de l'ATP", back: "Partir du résultat de l'hydrolyse (ADP + Pi) et rattacher un ion phosphate issu soit de la phosphorylcréatine (dans la cellule), soit des réserves des organes (glycogène, glucose, acides gras, protéines)." },
 
                     // CHAPITRE 3 : LES SYSTÈMES ÉNERGÉTIQUES (BIOÉNERGÉTIQUE)
                     { front: "[Ch. 3 - Énergie] Anaérobie Alactique (Voie 1 : PCr)", back: "Utilise la Créatine Phosphokinase (ADP + PCr -> ATP + Cr). Puissance : 3 à 5s. Capacité : < 20-30s." },
@@ -617,6 +622,17 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                     { front: "[Ch. 3 - Énergie] Seuils Lactiques SL1 et SL2", back: "SL1 (Seuil Aérobie) = 2 mmol/L de sang. SL2 (Seuil Anaérobie) = 4 mmol/L de sang (accumulation de lactate)." },
                     { front: "[Ch. 3 - Énergie] Seuils Ventilatoires SV1 et SV2", back: "SV1 : l'O2 reste dominant (ratio VE/VO2). SV2 : le CO2 devient dominant (ratio VE/VCO2)." },
                     { front: "[Ch. 3 - Énergie] Seuil Anaérobie selon le profil du sujet", back: "Sédentaires (45-60% VMA), Sprinters (65-70%), Sportifs co (70-85%), Endurance (80-92%)." },
+                    // --- NOUVEAUX AJOUTS CH. 3 ---
+                    { front: "[Ch. 3 - Énergie] Déplétion des réserves de PCr à l'effort maximal", back: "Une déplétion totale de la PCr n'est très rarement atteinte (il reste 10 à 15 %). Durant l'effort, la créatine phosphate (CP) diminue tandis que l'ATP reste constant." },
+                    { front: "[Ch. 3 - Énergie] Paramètres d'entraînement Anaérobie Alactique", back: "Intensité maximale (140-250 % VMA), distance de 30 à 150 m, durée de 5 à 20 s (voire 30 s), récupération longue de 3 à 5 min." },
+                    { front: "[Ch. 3 - Énergie] Pourquoi dit-on que l'acide lactique « n'existe pas » ?", back: "Le Pyruvate + H+ est immédiatement pris en charge par la navette NAD (libérant 1 ATP) pour former du lactate. À haute intensité, le muscle est congestionné en Acide Métabolique (acidité = douleur = mécanisme de sécurité)." },
+                    { front: "[Ch. 3 - Énergie] Est-il mauvais de produire beaucoup de lactate ?", back: "Non : 1 mole de glycogène donne 3 ATP et 2 moles de lactate. Plus le muscle produit de lactate par unité de temps, plus il synthétise d'ATP. L'athlète performant sur 10 s à 9 min est celui qui en produit le plus." },
+                    { front: "[Ch. 3 - Énergie] Concentrations en lactate selon les distances", back: "100m : 13-16 mmol/L | 200m : 18-20 mmol/L | 400-800-1500m : 22-26 mmol/L | 5000m : ~13 mmol/L | 10000m : ~8 mmol/L." },
+                    { front: "[Ch. 3 - Énergie] Cinétique d'apparition de la gêne lactique", back: "Pour une course à fond, la gêne associée à l'acidité est ressentie après 20 secondes et atteint son paroxysme en 40 secondes (400 m)." },
+                    { front: "[Ch. 3 - Énergie] Les 4 facteurs de déplétion des réserves musculaires en glycogène", back: "1) L'importance des réserves initiales. 2) Le niveau d'entraînement du sportif. 3) Le niveau et l'intensité de l'activité physique. 4) La qualité des fibres musculaires sollicitées." },
+                    { front: "[Ch. 3 - Énergie] Rôle du CO2 dans la mitochondrie (Cycle de Krebs)", back: "Le CO2 permet au lactate (transformé en Acétyl-Coenzyme A) d'entrer dans la mitochondrie pour alimenter le Cycle de Krebs, produisant NADH et FADH2." },
+                    { front: "[Ch. 3 - Énergie] Simultanéité des filières énergétiques", back: "Lors de tout effort, l'ensemble des filières est mis en action simultanément avec une dominante selon l'intensité/durée. L'Anaérobie Alactique dépend de l'Aérobie (pour la recharge de PCr) et s'exprime dans l'anaérobie lactique." },
+                    { front: "[Ch. 3 - Énergie] État d'équilibre entre SL1 et SL2 (3 mmol/L)", back: "Entre SL1 (2 mmol/L) et SL2 (4 mmol/L), on considère qu'à 3 mmol/L le système arrive encore à tamponner le lactate (capacité aérobie)." },
 
                     // CHAPITRE 4 : LE CŒUR ET L'ÉLECTROCARDIOGRAMME
                     { front: "[Ch. 4 - Le Cœur] Organisation du Septum", back: "Paroi musculaire étanche divisant le cœur en deux parties autonomes : le cœur droit et le cœur gauche." },
@@ -643,20 +659,29 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                     { front: "[Ch. 3 - Le Cœur] Signification de l'Onde T sur l'ECG", back: "Repolarisation = relâchement (diastole) des ventricules." },
                     { front: "[Ch. 3 - Le Cœur] Onde T atriale (repolarisation des oreillettes)", back: "Temps de repolarisation (diastole) des oreillettes, physiologiquement masqué sur l'ECG par l'onde PQ / complexe QRS." },
                     { front: "[Ch. 3 - Le Cœur] Mesure de la Fréquence Cardiaque (BPM)", back: "Nombre de cycles PQRST complets par minute (Battements Par Minute)." },
-                    
+                    // --- NOUVEAUX AJOUTS CH. 4 ---
+                    { front: "[Ch. 4 - Le Cœur] Pourquoi la durée du cycle PQRST varie-t-elle même au repos ?", back: "Même à l'état de repos stable, la durée du cycle cardio-électrique (intervalles R-R) varie en permanence sous l'effet antagoniste du système sympatho-vagal (déséquilibre permanent aboutissant à un équilibre général)." },
+
                     // CHAPITRE 5 : LE SYSTÈME NERVEUX AUTONOME (SNA)
                     { front: "[Ch. 5 - SNA] Différence Système Somatique vs Autonome", back: "Somatique : mouvements volontaires et environnement externe. Autonome : automatique, régule l'homéostasie interne." },
                     { front: "[Ch. 5 - SNA] Vitesse des voies Nerveuse vs Endocrinienne", back: "Voie nerveuse : réponse immédiate (milliseconde). Voie endocrinienne (hormones) : réponse lente (minutes à heures)." },
                     { front: "[Ch. 5 - SNA] Système Parasympathique (TROPHOTROPE)", back: "Freinateur, restaure l'énergie. Libère de l'acétylcholine : diminue la FC, la ventilation et le métabolisme, stimule la digestion." },
                     { front: "[Ch. 5 - SNA] Système Sympathique (ERGOTROPE)", back: "Accélérateur, prépare à l'action. Libère des catécholamines (adrénaline/noradrénaline) : augmente la FC, la vasoconstriction et la glycolyse." },
                     { front: "[Ch. 5 - SNA] Indicateurs de la VFC (Lf et Hl)", back: "Lf = reflet du travail sympathique (dominante si FC augmente). Hl = reflet du travail parasympathique (dominante si FC diminue)." },
+                    // --- NOUVEAUX AJOUTS CH. 5 ---
+                    { front: "[Ch. 5 - SNA] Actions antagonistes sur le foie, la vessie et les organes génitaux", back: "Parasympathique : stimule la bile, relâche la vessie, permet l'érection. Sympathique : stimule la sécrétion de glucose par le foie, contracte la vessie, permet l'éjaculation." },
+                    { front: "[Ch. 5 - SNA] Suivi VFC pré et post compétition (J-2, J+2, J+3)", back: "J-2 : dominante parasympathique (baisse de FC). J+2 : baisse de FC, retour à la baseline de début de saison. J+3 : rouge (beaucoup de travail), FC debout très basse = fatigue de l'organisme (système freinateur)." },
 
                     // CHAPITRE 6 : LA FRÉQUENCE CARDIAQUE ET L'ENTRAÎNEMENT
                     { front: "[Ch. 6 - FC] Phénomène de dérive cardiaque", back: "Hausse progressive de la FC lors d'un effort prolongé à vitesse constante due à la thermorégulation (redirection du sang à la peau)." },
                     { front: "[Ch. 6 - FC] Formules de FCmax Théorique (Åstrand vs Gellish)", back: "Åstrand (1954) : 220 - âge. Gellish (2007) : 206,9 - (0,67 x âge)." },
                     { front: "[Ch. 6 - FC] Effet de la position du corps sur la FCmax", back: "En position allongée, la FCmax diminue en moyenne de 5 à 10 bpm." },
                     { front: "[Ch. 6 - FC] FCrepos en altitude (Hypoxie aiguë vs chronique)", back: "Aiguë : hausse de FCrep proportionnelle à l'altitude. Chronique : baisse progressive de FCrep mais reste supérieure à la plaine." },
-                    { front: "[Ch. 6 - FC] Formule de Karvonen (FC de réserve)", back: "% FCmax = (FCexe - FCrep) / (FCmax - FCrep). FC cible = FCrep + % x (FCmax - FCrep)." }
+                    { front: "[Ch. 6 - FC] Formule de Karvonen (FC de réserve)", back: "% FCmax = (FCexe - FCrep) / (FCmax - FCrep). FC cible = FCrep + % x (FCmax - FCrep)." },
+                    // --- NOUVEAUX AJOUTS CH. 6 ---
+                    { front: "[Ch. 6 - FC] Durée minimale d'exercice pour que la FC reflète l'aérobie (Billat)", back: "Au moins 2 minutes (durée minimale pour que la FC donne une indication fiable de l'intensité relative du métabolisme aérobie)." },
+                    { front: "[Ch. 6 - FC] Variabilité de FCrepos : surentraînement vs surmenage", back: "L'entraînement aérobie et le surentraînement font tous deux baisser FCrep. Mais une baisse de FCrep accompagnée d'une chute de la tension artérielle indique un surmenage (mise au repos urgente)." },
+                    { front: "[Ch. 6 - FC] Amplitude cardiaque négative et zone rouge (97 % FCmax)", back: "Une chute rapide de la FC entre l'échauffement et le départ (amplitude négative) est un bon signe. Atteindre 97 % de FCmax (zone rouge) impose de ralentir pour éviter l'acidose métabolique." }
                 ],
                 qcms: [
                     {
@@ -913,6 +938,27 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                         correct: 1,
                         explanation: "L'enzyme Myosine ATPase est située directement sur la tête de myosine pour permettre l'hydrolyse de l'ATP sur site."
                     },
+                    // --- NOUVEAUX AJOUTS CH. 2 ---
+                    {
+                        question: "[Ch. 2 - Le Muscle] Quelle durée de contraction le stock intracellulaire d'ATP seul permet-il d'assurer ?",
+                        options: ["2 à 3 secondes", "15 à 20 secondes", "1 à 2 minutes"],
+                        correct: 0,
+                        explanation: "Le stock intracellulaire d'ATP est très faible et ne permet qu'une contraction de très faible durée (2 à 3 secondes)."
+                    },
+                    {
+                        question: "[Ch. 2 - Le Muscle] De combien diminue au maximum la concentration intracellulaire en ATP après un exercice maximal très intense ?",
+                        options: ["De 10 % maximum", "De 50 % maximum", "De 100 % (épuisement total)"],
+                        correct: 1,
+                        explanation: "La concentration intracellulaire en ATP diminue au maximum de 50 % après un exercice, aussi intense soit-il."
+                    },
+                    {
+                        question: "[Ch. 2 - Le Muscle] Selon quels deux paramètres les unités motrices sont-elles recrutées lors d'un mouvement ?",
+                        options: ["La longueur du tendon et la température cutanée", "La demande (niveau de force) et leur taille", "La fréquence respiratoire et la glycémie"],
+                        correct: 1,
+                        explanation: "Les unités motrices sont recrutées en fonction de la demande (niveau de force permettant le mouvement) et de leur taille."
+                    },
+
+                    // CHAPITRE 3 : LES SYSTÈMES ÉNERGÉTIQUES
                     {
                         question: "[Ch. 3 - Énergie] Quelle est la durée d'effort couverte en PUISSANCE par la filière Anaérobie Alactique ?",
                         options: ["3 à 5 secondes", "20 à 30 secondes", "2 à 3 minutes"],
@@ -997,6 +1043,109 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                         correct: 2,
                         explanation: "Le SA se situe à 45-60% chez les sédentaires, 65-70% chez les sprinters, 70-85% en sports co et 80-92% en endurance."
                     },
+                    // --- NOUVEAUX AJOUTS CH. 3 ---
+                    {
+                        question: "[Ch. 3 - Énergie] Quelle est la cinétique de réassort des réserves de phosphorylcréatine (PCr) au repos ?",
+                        options: ["50 % après 30 s et quasi 80 % après 2 min", "50 % après 6 min et 100 % après 20 min", "50 % après 5 h et 100 % après 46 h"],
+                        correct: 0,
+                        explanation: "Le réassort de la réserve PCr est très rapide : 50 % après 30 secondes et quasi 80 % après 2 minutes."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Que deviennent la créatine phosphate (CP) et l'ATP (triphosphate) durant un exercice anaérobie alactique ?",
+                        options: ["CP augmente et ATP diminue de 90 %", "CP diminue et Triphosphate (ATP) reste constant", "Les deux augmentent simultanément"],
+                        correct: 1,
+                        explanation: "Grâce à la resynthèse immédiate via la CPK, la CP diminue tandis que le taux d'ATP (triphosphate) reste constant (et la déplétion totale de PCr est rarement atteinte, baisse de 10-15 %)."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Quels sont les paramètres d'une séance visant à développer le système anaérobie alactique ?",
+                        options: ["140-250 % VMA, 30 à 150 m, durée 5-20 s, récupération longue 3-5 min", "110-120 % VMA, 300 à 500 m, récupération courte 1-2 min", "75-80 % VMA pendant 1 h à 2 h"],
+                        correct: 0,
+                        explanation: "Pour travailler l'anaérobie alactique (vitesse/explosivité), on travaille à 140-250 % VMA sur 30-150 m (5-20 s, voire 30 s) avec de longues récupérations (3-5 min)."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Pourquoi le glycogène est-il plus intéressant que le glucose dans la filière anaérobie lactique ?",
+                        options: ["Parce que le glycogène est déjà en stock dans le muscle, alors que le glucose transite par le sang (plus long)", "Parce que le glucose ne peut pas entrer dans la glycolyse", "Parce que le glycogène ne nécessite aucune enzyme"],
+                        correct: 0,
+                        explanation: "La filière utilise d'abord le glycogène en stock direct dans le muscle (plus intéressant) et le glucose passant dans le sang (moins intéressant car plus long)."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Combien d'ATP la navette NAD libère-t-elle au passage lorsqu'elle prend en charge les ions H+ pour former du lactate ?",
+                        options: ["1 ATP", "12 ATP", "38 ATP"],
+                        correct: 0,
+                        explanation: "La navette NAD prend en charge les ions H+ issus des 10 réactions de la glycolyse et libère au passage 1 ATP."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] En récupération PASSIVE après un effort épuisant de 2 minutes, quel pourcentage de lactate est éliminé en 1 h 15 min ?",
+                        options: ["50 %", "75 %", "88 %"],
+                        correct: 2,
+                        explanation: "En récupération passive : 50 % en 25 min, 75 % en 50 min, 88 % en 1 h 15 min et 100 % en 1 h 30 min."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] En récupération ACTIVE après un effort épuisant de 2 minutes, en combien de temps 100 % du lactate est-il éliminé ?",
+                        options: ["12 minutes", "20 minutes", "50 minutes"],
+                        correct: 1,
+                        explanation: "En récupération active : 50 % en 6 min, 75 % en 12 min et 100 % en 20 min."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Quel athlète réussit le mieux dans les disciplines courtes de 10 secondes à 9 minutes ?",
+                        options: ["Celui qui produit le moins de lactate possible", "Celui qui produit le plus de lactate par unité de temps (donc le plus d'ATP)", "Celui qui utilise uniquement ses triglycérides"],
+                        correct: 1,
+                        explanation: "Une mole de glycogène produit 3 ATP et 2 moles de lactate : plus le muscle produit de lactate par unité de temps, plus il synthétise d'ATP."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Quelle concentration de lactate sanguin observe-t-on environ après un 100 m sprint vs un 10 000 m ?",
+                        options: ["100 m : 13-16 mmol/L | 10 000 m : ~8 mmol/L", "100 m : 2 mmol/L | 10 000 m : 25 mmol/L", "100 m : 26 mmol/L | 10 000 m : 20 mmol/L"],
+                        correct: 0,
+                        explanation: "Le cours indique : 100 m (~13-16 mmol/L), 200 m (~18-20 mmol/L), 400-800-1500 m (~22-26 mmol/L), 5000 m (~13 mmol/L) et 10000 m (~8 mmol/L)."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Lors d'une course à fond, après combien de secondes la gêne liée à l'acidité est-elle ressentie, et quand atteint-elle son paroxysme ?",
+                        options: ["Gêne après 5 s, paroxysme à 15 s", "Gêne après 20 s, paroxysme en 40 s (400 m)", "Gêne après 2 min, paroxysme à 10 min"],
+                        correct: 1,
+                        explanation: "Pour une course à fond, la gêne associée à l'acide métabolique est ressentie après 20 s et atteint son paroxysme en 40 s (400 m)."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Quels sont les paramètres d'entraînement pour développer la Capacité Anaérobie Lactique (CAL - systèmes tampons) ?",
+                        options: ["110-120 % VMA, 300 à 500 m, durée 40 s à 1 min 30, récup inter-exo 1-2 min et inter-séries 6-12 min", "150 % VMA, 200-350 m, récup 3-5 min", "140-250 % VMA, 30-150 m, récup 3-5 min"],
+                        correct: 0,
+                        explanation: "La CAL (supporter la montée d'acide) se travaille à 110-120 % VMA sur 300-500 m (40 s - 1 min 30) avec récup courte entre répétitions (1-2 min) et longue entre séries (6-12 min)."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] En combien de temps l'épuisement total des réserves en glycogène est-il atteint à 75 % de VMA ?",
+                        options: ["45 minutes", "1 h 30 à 2 h", "4 heures"],
+                        correct: 1,
+                        explanation: "L'épuisement total des réserves en glycogène est réalisé en 1 h à 80 % de VMA, et en 1 h 30 à 2 h à 75 % de VMA."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Quel pourcentage des réserves en glycogène est reconstitué dès la 5ème heure suivant l'épuisement ?",
+                        options: ["25 %", "50 %", "80 %"],
+                        correct: 1,
+                        explanation: "50 % des réserves en glycogène sont reconstituées dès la 5ème heure, et la reconstitution totale (100 %) est complète en 46 h."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Parmi les propositions suivantes, laquelle regroupe exactement les 4 facteurs dont dépend la déplétion des réserves musculaires en glycogène ?",
+                        options: [
+                            "Réserves initiales, niveau d'entraînement, niveau/intensité de l'activité physique, qualité des fibres sollicitées",
+                            "Taille du sportif, poids du cœur, température de l'eau, longueur des leviers osseux",
+                            "Vitesse de conduction du nerf sciatique, taux de calcium sanguin, diamètre des tendons, fréquence cardiaque de repos"
+                        ],
+                        correct: 0,
+                        explanation: "Selon le cours, la déplétion dépend de : 1) l'importance des réserves initiales, 2) du niveau d'entraînement du sportif, 3) du niveau et de l'intensité de l'activité physique, 4) de la qualité des fibres musculaires sollicitées."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] À quelle concentration de lactate sanguin (milieu entre SL1 et SL2) considère-t-on que le système arrive encore à tamponner le lactate (capacité aérobie) ?",
+                        options: ["1 mmol/L", "3 mmol/L", "6 mmol/L"],
+                        correct: 1,
+                        explanation: "Entre SL1 (2 mmol/L) et SL2 (4 mmol/L), on considère qu'au milieu, soit à 3 mmol/L, le système arrive encore à tamponner le lactate (capacité aérobie)."
+                    },
+                    {
+                        question: "[Ch. 3 - Énergie] Entre quels pourcentages de VO2max ou de VMA se situe le seuil anaérobie chez des sprinters vs des sportifs de sports collectifs ?",
+                        options: ["Sprinters : 65-70 % | Sports co (entraînés) : 70-85 %", "Sprinters : 80-92 % | Sports co : 45-60 %", "Sprinters : 45-60 % | Sports co : 90-95 %"],
+                        correct: 0,
+                        explanation: "Le tableau du cours donne : sédentaires (45-60 %), sprinters (65-70 %), sportifs entraînés / sports co (70-85 %), sportifs d'endurance (80-92 %)."
+                    },
+
+                    // CHAPITRE 3 & 4 : LE CŒUR
                     {
                         question: "[Ch. 3 - Le Cœur] Quelle paroi musculaire étanche divise le cœur en deux parties autonomes (Cœur Droit et Cœur Gauche) ?",
                         options: ["L'aponévrose", "Le septum", "L'épimysium"],
@@ -1129,6 +1278,21 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                         correct: 1,
                         explanation: "L'onde T atriale (repolarisation des oreillettes) est physiologiquement cachée par le complexe QRS / PQ."
                     },
+                    // --- NOUVEAUX AJOUTS CH. 4 ---
+                    {
+                        question: "[Ch. 4 - Le Cœur] Que mesure l'intervalle ST sur un tracé électrocardiographique ?",
+                        options: ["La durée du signal électrique entre la fin de QRS et le début de l'onde T", "La contraction complète des oreillettes", "La durée entre deux ondes P consécutives"],
+                        correct: 0,
+                        explanation: "L'intervalle ST correspond à la durée du signal électrique entre la fin de QRS et le début de T."
+                    },
+                    {
+                        question: "[Ch. 4 - Le Cœur] Pourquoi la durée du cycle cardio-électrique (intervalle R-R) n'est-elle pas fixe même au repos complet ?",
+                        options: ["Parce que le nœud sinusal s'épuise toutes les 10 secondes", "Parce qu'il existe un déséquilibre permanent entre les systèmes sympathique et parasympathique dont la globalité aboutit à un équilibre général", "Parce que la valve mitrale fuit au repos"],
+                        correct: 1,
+                        explanation: "Même à l'état de repos stable, le cycle est sous les effets antagonistes permanents du système sympatho-vagal, créant la variabilité des intervalles R-R (VFC)."
+                    },
+
+                    // CHAPITRE 5 : LE SYSTÈME NERVEUX AUTONOME (SNA)
                     {
                         question: "[Ch. 5 - SNA] Quelle est la vitesse de réponse du Système Nerveux Autonome par voie nerveuse face à une stimulation ?",
                         options: ["De l'ordre de la milliseconde", "De 5 à 10 minutes", "De plusieurs heures"],
@@ -1153,6 +1317,25 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                         correct: 1,
                         explanation: "Lf traduit le travail sympathique (FC monte) et Hl traduit le travail parasympathique (FC descend)."
                     },
+                    // --- NOUVEAUX AJOUTS CH. 5 ---
+                    {
+                        question: "[Ch. 5 - SNA] Quelles sont les actions antagonistes du système Parasympathique vs Sympathique sur le foie et la vessie ?",
+                        options: [
+                            "Parasympathique : stimule la bile et relâche la vessie | Sympathique : stimule la sécrétion de glucose et contracte la vessie",
+                            "Parasympathique : stimule le glucose et contracte la vessie | Sympathique : stimule la bile et relâche la vessie",
+                            "Les deux systèmes stimulent simultanément la sécrétion de glucose et relâchent la vessie"
+                        ],
+                        correct: 0,
+                        explanation: "Selon le tableau des actions antagonistes : le parasympathique stimule la sécrétion de bile et relâche la vessie ; le sympathique stimule la sécrétion de glucose et contracte la vessie."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Lors d'un suivi VFC pré et post compétition, qu'observe-t-on à J+3 lorsque l'organisme est fatigué ?",
+                        options: ["Une FC debout très basse signant l'intervention du système freinateur (parasympathique)", "Une disparition totale de l'activité parasympathique", "Une FC de repos supérieure à 150 bpm"],
+                        correct: 0,
+                        explanation: "À J-2 on observe une dominante parasympathique (baisse de FC), à J+2 un retour aux valeurs de la data base, et à J+3 (fatigue de l'organisme) une FC debout très basse due au système freinateur."
+                    },
+
+                    // CHAPITRE 6 : LA FRÉQUENCE CARDIAQUE ET L'ENTRAÎNEMENT
                     {
                         question: "[Ch. 6 - FC] Qu'est-ce que la 'dérive cardiaque' lors d'un effort de longue durée à vitesse constante ?",
                         options: ["Une baisse progressive de la FC par fatigue", "Une hausse progressive de la FC due à la redirection du sang vers la peau", "Une arythmie ventriculaire"],
@@ -1182,8 +1365,61 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                         options: ["160 bpm", "170 bpm", "180 bpm"],
                         correct: 1,
                         explanation: "Karvonen : FCcible = FCrep + 0,8 x (FCmax - FCrep) = 50 + 0,8 x (200 - 50) = 50 + 120 = 170 bpm."
+                    },
+                    // --- NOUVEAUX AJOUTS CH. 6 ---
+                    {
+                        question: "[Ch. 6 - FC] Selon Billat (2003), quelle est la durée minimale d'un exercice pour que la fréquence cardiaque soit un reflet fiable du métabolisme aérobie ?",
+                        options: ["30 secondes", "Au moins 2 minutes", "10 minutes"],
+                        correct: 1,
+                        explanation: "Billat (2003) précise que la FC donne une indication fiable de l'intensité relative pour les exercices d'au moins deux minutes."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Comment évolue classiquement la FCmax d'un sportif sous l'effet de l'entraînement ?",
+                        options: ["Elle augmente de 15 à 20 bpm", "Elle diminue de quelques battements par minute (bpm)", "Elle devient égale à la FCrepos"],
+                        correct: 1,
+                        explanation: "Classiquement, la FCmax diminue de quelques battements par minute (bpm) avec l'entraînement."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Quel signe clinique associé à une baisse de la FCrepos indique qu'un athlète est en état de SURMENAGE et doit être mis au repos ?",
+                        options: ["Une chute de la tension artérielle", "Une augmentation de la glycémie à jeun", "Une hausse de la température cutanée"],
+                        correct: 0,
+                        explanation: "L'entraînement aérobie et le surentraînement font tous deux baisser FCrep ; mais si cette baisse s'observe avec une chute de la tension artérielle, l'athlète est en surmenage."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Selon Chatard, dans quelle plage la FC proche du repos peut-elle varier sous l'effet du stress sans lien avec une demande énergétique ?",
+                        options: ["De 40 à 120 bpm", "De 60 à 75 bpm uniquement", "De 150 à 200 bpm"],
+                        correct: 0,
+                        explanation: "Chatard observe une augmentation de la FC liée au stress de l'activité particulièrement visible proche du repos où la FC peut varier de 40 à 120 bpm sans demande énergétique."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Que se passe-t-il pour la FCrepos en altitude une fois l'acclimatation réalisée, et que précise Richalet en hypoxie prolongée ?",
+                        options: [
+                            "Elle revient au niveau de la mer si l'altitude reste < 3 000 m ; en hypoxie prolongée elle diminue progressivement mais reste supérieure à la normoxie",
+                            "Elle tombe en dessous de 30 bpm quelle que soit l'altitude",
+                            "Elle continue d'augmenter de 10 % chaque semaine indéfiniment"
+                        ],
+                        correct: 0,
+                        explanation: "Une fois acclimatée, FCrep revient à celle du niveau de la mer si l'on reste sous 3 000 m. Richalet précise qu'en hypoxie prolongée, elle baisse progressivement mais reste supérieure aux valeurs de normoxie."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Quelle différence en bpm obtient-on à 80 % pour un athlète (FCrep = 50, FCmax = 200) entre la formule de Karvonen et un simple pourcentage de FCmax ?",
+                        options: ["5 bpm (165 vs 160 bpm)", "10 bpm (170 vs 160 bpm)", "20 bpm (180 vs 160 bpm)"],
+                        correct: 1,
+                        explanation: "Karvonen donne 50 + 0,8 × (200 - 50) = 170 bpm, contre 0,8 × 200 = 160 bpm en %FCmax brut, soit une différence de 10 bpm (d'où l'intérêt des zones de Demenois)."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Sur un enregistrement de course, que signifie une chute de la FC (amplitude négative) juste après l'échauffement, et quel est le risque si le coureur atteint 97 % de sa FCmax ?",
+                        options: [
+                            "La chute de FC est un bon signe ; à 97 % de FCmax (zone rouge) il doit ralentir sinon il bascule en acidose métabolique",
+                            "La chute de FC est un signe de malaise ; à 97 % il doit accélérer pour passer en filière alactique",
+                            "La chute de FC indique un manque d'échauffement ; à 97 % il est en récupération active"
+                        ],
+                        correct: 0,
+                        explanation: "La chute de la FC entre l'échauffement et le départ (amplitude cardiaque négative) est un bon signe. En zone rouge (97 % FCmax), le coureur doit ralentir sinon il bascule en acidose métabolique."
                     }
                 ],
+                schemas: []
+            },
                 schemas: [
                     {
                         titre: "Anatomie interne du cœur",
