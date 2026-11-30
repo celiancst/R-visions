@@ -674,8 +674,6 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                             { numero: 17, reponsesValides: ["métatarsien I", "metatarsien I", "1er métatarsien", "premier métatarsien"] }
                         ]
                     },
-                        ]
-                    },
                 ]
             },
 
@@ -755,12 +753,12 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                     { front: "[Ch. 3 - Énergie] État d'équilibre entre SL1 et SL2 (3 mmol/L)", back: "Entre SL1 (2 mmol/L) et SL2 (4 mmol/L), on considère qu'à 3 mmol/L le système arrive encore à tamponner le lactate (capacité aérobie)." },
 
                     // CHAPITRE 4 : LE CŒUR ET L'ÉLECTROCARDIOGRAMME
-                    { front: "[Ch. 4 - Le Cœur] Organisation du Septum", back: "Paroi musculaire étanche divisant le cœur en deux parties autonomes : le cœur droit et le cœur gauche." },
-                    { front: "[Ch. 4 - Le Cœur] Trajet du sang vicié (Cœur Droit)", back: "Veines caves (inf/sup) → Oreillette Droite → (Valve tricuspide) → Ventricule Droit → (Valve pulmonaire) → Artère pulmonaire." },
-                    { front: "[Ch. 4 - Le Cœur] Trajet du sang oxygéné (Cœur Gauche)", back: "4 Veines pulmonaires → Oreillette Gauche → (Valve mitrale) → Ventricule Gauche → (Valve aortique) → Artère Aorte." },
-                    { front: "[Ch. 4 - Le Cœur] Tissu nodal et pacemakers", back: "Nœud Sinusal (pacemaker dans l'OD) → Nœud Auriculo-Ventriculaire (NAV) → Faisceau de His → Réseau de Purkinje." },
-                    { front: "[Ch. 4 - Le Cœur] Signification des ondes ECG (P, QRS, T)", back: "Onde P = dépolarisation auriculaire (systole). QRS = dépolarisation ventriculaire (systole). Onde T = repolarisation ventriculaire (diastole)." },
-                    { front: "[Ch. 4 - Le Cœur] Intervalle PQ et Onde T atriale", back: "Intervalle PQ : propagation du signal du nœud sinusal au NAV/His. L'onde T atriale (repolarisation des oreillettes) est masquée par QRS/PQ." },
+                    { front: "[Ch. 3 - Le Cœur] Organisation du Septum", back: "Paroi musculaire étanche divisant le cœur en deux parties autonomes : le cœur droit et le cœur gauche." },
+                    { front: "[Ch. 3 - Le Cœur] Trajet du sang vicié (Cœur Droit)", back: "Veines caves (inf/sup) → Oreillette Droite → (Valve tricuspide) → Ventricule Droit → (Valve pulmonaire) → Artère pulmonaire." },
+                    { front: "[Ch. 3 - Le Cœur] Trajet du sang oxygéné (Cœur Gauche)", back: "4 Veines pulmonaires → Oreillette Gauche → (Valve mitrale) → Ventricule Gauche → (Valve aortique) → Artère Aorte." },
+                    { front: "[Ch. 3 - Le Cœur] Tissu nodal et pacemakers", back: "Nœud Sinusal (pacemaker dans l'OD) → Nœud Auriculo-Ventriculaire (NAV) → Faisceau de His → Réseau de Purkinje." },
+                    { front: "[Ch. 3 - Le Cœur] Signification des ondes ECG (P, QRS, T)", back: "Onde P = dépolarisation auriculaire (systole). QRS = dépolarisation ventriculaire (systole). Onde T = repolarisation ventriculaire (diastole)." },
+                    { front: "[Ch. 3 - Le Cœur] Intervalle PQ et Onde T atriale", back: "Intervalle PQ : propagation du signal du nœud sinusal au NAV/His. L'onde T atriale (repolarisation des oreillettes) est masquée par QRS/PQ." },
                     { front: "[Ch. 3 - Le Cœur] Nature et structure générale du cœur", back: "Muscle cardiaque (myocarde) formé de 4 cavités (2 oreillettes, 2 ventricules) séparées de façon étanche par le septum." },
                     { front: "[Ch. 3 - Le Cœur] Le Cœur Droit et la Petite Circulation", back: "Gère la circulation pulmonaire. L'oreillette droite reçoit le sang vicié (pauvre en O2, riche en CO2) via les veines caves sup et inf." },
                     { front: "[Ch. 3 - Le Cœur] Valves du Cœur Droit", back: "Valve tricuspide (entre OD et VD) et valve pulmonaire (entre VD et l'artère pulmonaire)." },
@@ -778,19 +776,30 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                     { front: "[Ch. 3 - Le Cœur] Signification de l'Intervalle ST sur l'ECG", back: "Durée du signal électrique comprise entre la fin du complexe QRS et le début de l'onde T." },
                     { front: "[Ch. 3 - Le Cœur] Signification de l'Onde T sur l'ECG", back: "Repolarisation = relâchement (diastole) des ventricules." },
                     { front: "[Ch. 3 - Le Cœur] Onde T atriale (repolarisation des oreillettes)", back: "Temps de repolarisation (diastole) des oreillettes, physiologiquement masqué sur l'ECG par l'onde PQ / complexe QRS." },
-                    { front: "[Ch. 3 - Le Cœur] Mesure de la Fréquence Cardiaque (BPM)", back: "Nombre de cycles PQRST complets par minute (Battements Par Minute)." },
-                    // --- NOUVEAUX AJOUTS CH. 4 ---
-                    { front: "[Ch. 4 - Le Cœur] Pourquoi la durée du cycle PQRST varie-t-elle même au repos ?", back: "Même à l'état de repos stable, la durée du cycle cardio-électrique (intervalles R-R) varie en permanence sous l'effet antagoniste du système sympatho-vagal (déséquilibre permanent aboutissant à un équilibre général)." },
+                    { front: "[Ch. 3 - Le Cœur] Mesure de la Fréquence Cardiaque (BPM)", back: "Nombre de cycles PQRST complets par minute (Battements Par Minute)." 
+                    { front: "[Ch. 3 - Le Cœur] Pourquoi la durée du cycle PQRST varie-t-elle même au repos ?", back: "Même à l'état de repos stable, la durée du cycle cardio-électrique (intervalles R-R) varie en permanence sous l'effet antagoniste du système sympatho-vagal (déséquilibre permanent aboutissant à un équilibre général)." },
 
                     // CHAPITRE 5 : LE SYSTÈME NERVEUX AUTONOME (SNA)
-                    { front: "[Ch. 5 - SNA] Différence Système Somatique vs Autonome", back: "Somatique : mouvements volontaires et environnement externe. Autonome : automatique, régule l'homéostasie interne." },
-                    { front: "[Ch. 5 - SNA] Vitesse des voies Nerveuse vs Endocrinienne", back: "Voie nerveuse : réponse immédiate (milliseconde). Voie endocrinienne (hormones) : réponse lente (minutes à heures)." },
-                    { front: "[Ch. 5 - SNA] Système Parasympathique (TROPHOTROPE)", back: "Freinateur, restaure l'énergie. Libère de l'acétylcholine : diminue la FC, la ventilation et le métabolisme, stimule la digestion." },
-                    { front: "[Ch. 5 - SNA] Système Sympathique (ERGOTROPE)", back: "Accélérateur, prépare à l'action. Libère des catécholamines (adrénaline/noradrénaline) : augmente la FC, la vasoconstriction et la glycolyse." },
-                    { front: "[Ch. 5 - SNA] Indicateurs de la VFC (Lf et Hl)", back: "Lf = reflet du travail sympathique (dominante si FC augmente). Hl = reflet du travail parasympathique (dominante si FC diminue)." },
-                    // --- NOUVEAUX AJOUTS CH. 5 ---
-                    { front: "[Ch. 5 - SNA] Actions antagonistes sur le foie, la vessie et les organes génitaux", back: "Parasympathique : stimule la bile, relâche la vessie, permet l'érection. Sympathique : stimule la sécrétion de glucose par le foie, contracte la vessie, permet l'éjaculation." },
-                    { front: "[Ch. 5 - SNA] Suivi VFC pré et post compétition (J-2, J+2, J+3)", back: "J-2 : dominante parasympathique (baisse de FC). J+2 : baisse de FC, retour à la baseline de début de saison. J+3 : rouge (beaucoup de travail), FC debout très basse = fatigue de l'organisme (système freinateur)." },
+                    // ==========================================
+                    { front: "[Ch. 5 - SNA] Autre nom du Système Nerveux Autonome (SNA) ?", back: "Système neuro-végétatif." },
+                    { front: "[Ch. 5 - SNA] Composition du SNC vs SNP ?", back: "SNC : encéphale + moelle épinière | SNP : nerfs spinaux + ganglions." },
+                    { front: "[Ch. 5 - SNA] Les 2 divisions du Système Nerveux Périphérique (SNP) ?", back: "Système nerveux somatique (contrôle moteur) + Système nerveux autonome (SNA)." },
+                    { front: "[Ch. 5 - SNA] Système Somatique vs Système Autonome ?", back: "Somatique : mouvements volontaires, muscles/peau, milieu externe | SNA : automatique, régule l'homéostasie interne." },
+                    { front: "[Ch. 5 - SNA] Les 5 fonctions vitales régulées par le SNA ?", back: "1. Digestion | 2. Sécrétions hormonales | 3. Thermorégulation | 4. Ventilation | 5. Rythme cardiaque (VFC)." },
+                    { front: "[Ch. 5 - SNA] Autres éléments contrôlés par le SNA ?", back: "Muscles lisses (vaisseaux, viscères), sécrétions exocrines, système immunitaire, métabolisme énergétique." },
+                    { front: "[Ch. 5 - SNA] Vitesse et durée : Voie nerveuse vs Voie endocrinienne ?", back: "Nerveuse : réponse immédiate (ms) | Endocrinienne : réponse lente (min à heures), effet durable (sec à années)." },
+                    { front: "[Ch. 5 - SNA] Comment le SNA maintient-il l'homéostasie ?", back: "Par un déséquilibre perpétuel d'actions antagonistes (+/-) entre les systèmes parasympathique et sympathique." },
+                    { front: "[Ch. 5 - SNA] Rôle et qualificatif du Système Parasympathique ?", back: "TROPHOTROPE : modérateur, freinateur, régénération, récupération, restaure et stocke l'énergie." },
+                    { front: "[Ch. 5 - SNA] Neurotransmetteur du Système Parasympathique ?", back: "L'acétylcholine." },
+                    { front: "[Ch. 5 - SNA] Rôle et qualificatif du Système Sympathique ?", back: "ERGOTROPE : dynamiseur, accélérateur, produit l'énergie, prépare à l'action motrice et intellectuelle." },
+                    { front: "[Ch. 5 - SNA] Neurotransmetteurs du Système Sympathique ?", back: "Les catécholamines : noradrénaline et adrénaline." },
+                    { front: "[Ch. 5 - SNA] Action antagoniste sur le Métabolisme (Para vs Symp) ?", back: "Para : diminue | Symp : augmente." },
+                    { front: "[Ch. 5 - SNA] Action antagoniste sur la FC et la Ventilation (Para vs Symp) ?", back: "Para : baisse BPM et FR | Symp : augmente BPM et FR." },
+                    { front: "[Ch. 5 - SNA] Facteurs externes influençant l'antagonisme sympatho-vagal ?", back: "Sommeil, alimentation, environnement (géo, météo, chimique/médicaments, social, médical)." },
+                    { front: "[Ch. 5 - SNA] Conversion des données ECG pour analyser le SNA ?", back: "ECG (en ms) → conversion Hertz en ms → importation sur logiciel." },
+                    { front: "[Ch. 5 - SNA] Signification des bandes Lf et Hl en analyse VFC ?", back: "Lf : travail sympathique (dominante si ↑ FC) | Hl : travail parasympathique (dominante si ↓ FC)." },
+                    { front: "[Ch. 5 - SNA] Suivi VFC compétition : J-2 et J+2 (vs data base) ?", back: "J-2 : parasympathique (↓ FC) | J+2 : ↓ FC, valeurs identiques à la data base." },
+                    { front: "[Ch. 5 - SNA] Suivi VFC compétition : signification de J+3 ?", back: "Rouge (= bcp de travail, ↑ sympathique) + FC debout très basse = fatigue de l'organisme (système freinateur)." },
 
                     // CHAPITRE 6 : LA FRÉQUENCE CARDIAQUE ET L'ENTRAÎNEMENT
                     { front: "[Ch. 6 - FC] Phénomène de dérive cardiaque", back: "Hausse progressive de la FC lors d'un effort prolongé à vitesse constante due à la thermorégulation (redirection du sang à la peau)." },
@@ -801,8 +810,44 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                     // --- NOUVEAUX AJOUTS CH. 6 ---
                     { front: "[Ch. 6 - FC] Durée minimale d'exercice pour que la FC reflète l'aérobie (Billat)", back: "Au moins 2 minutes (durée minimale pour que la FC donne une indication fiable de l'intensité relative du métabolisme aérobie)." },
                     { front: "[Ch. 6 - FC] Variabilité de FCrepos : surentraînement vs surmenage", back: "L'entraînement aérobie et le surentraînement font tous deux baisser FCrep. Mais une baisse de FCrep accompagnée d'une chute de la tension artérielle indique un surmenage (mise au repos urgente)." },
-                    { front: "[Ch. 6 - FC] Amplitude cardiaque négative et zone rouge (97 % FCmax)", back: "Une chute rapide de la FC entre l'échauffement et le départ (amplitude négative) est un bon signe. Atteindre 97 % de FCmax (zone rouge) impose de ralentir pour éviter l'acidose métabolique." }
-                ],
+					{ front: "[Ch. 6 - FC] Amplitude cardiaque négative et zone rouge (97 % FCmax)", back: "Une chute rapide de la FC entre l'échauffement et le départ (amplitude négative) est un bon signe. Atteindre 97 % de FCmax (zone rouge) impose de ralentir pour éviter l'acidose métabolique." }
+               		// =========================================================================
+                    // CHAPITRE : FRÉQUENCE CARDIAQUE & ENTRAÎNEMENT
+                    // =========================================================================
+
+                    // --- 1. VALIDITÉ DE LA FC & DÉRIVE CARDIAQUE ---
+                    { front: "[FC & Entraînement] Durée minimale d'effort pour utiliser la FC (Billat, 2003) ?", back: "Au moins 2 minutes (durée minimale pour donner une indication fiable de l'intensité relative du métabolisme aérobie)." },
+                    { front: "[FC & Entraînement] Entre quels pourcentages la relation FC / VO2 est-elle linéaire ?", back: "Entre 50 % et 90 % de FCmax." },
+                    { front: "[FC & Entraînement] Qu'est-ce que la dérive cardiaque ?", back: "Augmentation progressive de la FC (et baisse du VES) lors d'un exercice prolongé à vitesse/intensité constante." },
+                    { front: "[FC & Entraînement] Causes physiologiques de la dérive cardiaque ?", back: "Redirection du sang vers la peau (thermorégulation / sudation) + déshydratation → ↑ FC pour maintenir le débit cardiaque." },
+
+                    // --- 2. FRÉQUENCE CARDIAQUE MAXIMALE (FCmax) ---
+                    { front: "[FC & Entraînement] Formule d'Åstrand (1954) et sa limite majeure ?", back: "FCmax = 220 - âge | Décrit assez peu la réalité surtout > 30 ans (erreur de prédiction majeure, inexploitable à haut niveau)." },
+                    { front: "[FC & Entraînement] Formules de Tanaka et Gellish pour estimer FCmax ?", back: "Tanaka : 208 - (0,7 × âge) | Gellish : 207 - (0,7 × âge)." },
+                    { front: "[FC & Entraînement] Les 3 conditions pour connaître la vraie FCmax (Chatard) ?", back: "1. Exercice épuisant | 2. Spécifique à la discipline (tapis roulant ou ergocycle) | 3. Réalisé sur plusieurs mesures." },
+                    { front: "[FC & Entraînement] Effet de l'entraînement sur la FCmax ?", back: "Classiquement, FCmax diminue de quelques battements par minute (bpm)." },
+                    { front: "[FC & Entraînement] Effet de la position allongée / natation sur FCmax (Chatard) ?", back: "Baisse de 5 à 10 bpm (meilleur retour veineux, suppression de la gravité)." },
+
+                    // --- 3. FC DE REPOS, STRESS, SURENTRAÎNEMENT & SURMENAGE ---
+                    { front: "[FC & Entraînement] Protocole strict de mesure de la FCrepos ?", back: "Le matin au réveil, allongé au calme, avant de se lever et à jeun." },
+                    { front: "[FC & Entraînement] Effet de l'entraînement d'endurance sur FCrepos ?", back: "Bradycardie de repos (↓ FCrep) par renforcement du système parasympathique et ↑ du VES." },
+                    { front: "[FC & Entraînement] Effet du stress proche du repos sur la FC (Chatard) ?", back: "Variation de 40 à 120 bpm sans aucune augmentation de la demande énergétique." },
+                    { front: "[FC & Entraînement] Que peut indiquer une faible FCrepos ?", back: "Un bon entraînement aérobie OU un état de surentraînement." },
+                    { front: "[FC & Entraînement] Distinction Surentraînement vs Surmenage via FCrepos ?", back: "Surentraînement : ↓ FCrep | Surmenage : ↓ FCrep + chute de la tension artérielle (mise au repos rapide obligatoire)." },
+
+                    // --- 4. EFFET DE L'ALTITUDE SUR LA FC ---
+                    { front: "[FC & Entraînement] Effet de l'altitude dès 2500 m sur FCrepos (sans acclimatation) ?", back: "+10 % de FCrep par palier de 500 m (revient proche du niveau de la mer une fois acclimatée sous 3000 m)." },
+                    { front: "[FC & Entraînement] Hypoxie aiguë vs hypoxie chronique sur la FC (Richalet) ?", back: "Hypoxie aiguë : ↑ FC repos et exercice | Hypoxie chronique : la FC diminue progressivement avec l'acclimatation mais reste supérieure à la normoxie." },
+
+                    // --- 5. INDIVIDUALISATION : KARVONEN, ZONES DE DEMENOIS & ANALYSE DE COURSE ---
+                    { front: "[FC & Entraînement] Formules de la FC de réserve (FCr) et de Karvonen ?", back: "FCr = FCmax - FCrep | FCcible = FCrep + (% × FCr)." },
+                    { front: "[FC & Entraînement] Limites pratiques de la FCrepos et de la formule de Karvonen ?", back: "FCrep varie beaucoup d'un jour à l'autre et sa mesure est fastidieuse (le matin avant le lever, à jeun)." },
+                    { front: "[FC & Entraînement] Quel écart existe-t-il entre %FCmax brut et Karvonen ?", back: "Environ 10 bpm d'écart (ex. : 160 bpm en %FCmax brut contre 170 bpm avec Karvonen)." },
+                    { front: "[FC & Entraînement] Quel est l'intérêt des zones d'entraînement de Demenois ?", back: "Absorber sans conséquence l'écart d'environ 10 bpm entre le calcul brut (%FCmax) et la formule de Karvonen." },
+                    { front: "[FC & Entraînement] Amplitude cardiaque négative post-échauffement : signification ?", back: "Chute rapide de la FC entre la fin de l'échauffement et le départ : c'est un bon signe de forme." },
+                    { front: "[FC & Entraînement] Que signifie atteindre 97 % de FCmax (zone rouge) en course ?", back: "Il faut ralentir immédiatement, sinon l'athlète bascule en acidose métabolique." },
+                    { front: "[FC & Entraînement] Que traduit une chute rapide de la FC à 1 min post-effort ?", back: "Bonne capacité de récupération aérobie et réactivation efficace du système parasympathique." },
+				],
                 qcms: [
                     {
                         question: "[Ch. 1 - Thermorégulation] Lors d'un exercice physique, quel est le bilan de la transformation de l'énergie chimique selon le principe de la thermodynamique ?",
@@ -1536,7 +1581,191 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                         ],
                         correct: 0,
                         explanation: "La chute de la FC entre l'échauffement et le départ (amplitude cardiaque négative) est un bon signe. En zone rouge (97 % FCmax), le coureur doit ralentir sinon il bascule en acidose métabolique."
-                    }
+                    },
+					// --- AJOUTS CH. 5 - SYSTÈME NERVEUX AUTONOME (SNA) ---
+                    {
+                        question: "[Ch. 5 - SNA] De quels éléments est constitué le Système Nerveux Périphérique (SNP) ?",
+                        options: [
+                            "De l'encéphale et de la moelle épinière",
+                            "Des nerfs spinaux et des ganglions (regroupant le système somatique et le système autonome)",
+                            "Uniquement des glandes endocrines"
+                        ],
+                        correct: 1,
+                        explanation: "Le système nerveux central comprend l'encéphale et la moelle épinière, tandis que le système nerveux périphérique (nerfs spinaux + ganglions) regroupe le système somatique et le système autonome."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Quelle structure musculaire est directement contrôlée par l'antagonisme contraction/relâchement du Système Nerveux Autonome ?",
+                        options: [
+                            "Les muscles striés squelettiques des membres",
+                            "Les muscles lisses des vaisseaux sanguins et des viscères",
+                            "Uniquement les muscles peauciers du visage"
+                        ],
+                        correct: 1,
+                        explanation: "Le SNA contrôle de manière automatique l'antagonisme contraction/relâchement des muscles lisses (vaisseaux et viscères), les sécrétions exocrines, le système immunitaire et le métabolisme."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Quelle peut être la durée des effets déclenchés par la voie endocrinienne (hormonale) du SNA ?",
+                        options: [
+                            "De l'ordre de la milliseconde uniquement",
+                            "De quelques secondes à plusieurs années",
+                            "Strictement inférieure à 2 minutes"
+                        ],
+                        correct: 1,
+                        explanation: "La voie endocrinienne a une réponse lente (quelques minutes à plusieurs heures) mais ses effets peuvent durer de quelques secondes à plusieurs années."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Quelles sont les actions du système Parasympathique (Trophotrope) sur les glandes salivaires, les vaisseaux sanguins et le foie ?",
+                        options: [
+                            "Augmente l'activation des glandes salivaires, provoque une vasodilatation et stimule la sécrétion de bile",
+                            "Stoppe la salivation, provoque une vasoconstriction et libère du glucose",
+                            "Diminue le débit digestif et contracte les bronches"
+                        ],
+                        correct: 0,
+                        explanation: "Le système parasympathique restaure l'énergie : il active les glandes salivaires et la digestion, provoque une vasodilatation et stimule la sécrétion de bile par le foie."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Quelles sont les actions du système Sympathique (Ergotrope) sur le foie, la vessie et la digestion ?",
+                        options: [
+                            "Stimule la sécrétion de bile, relâche la vessie et accélère la digestion",
+                            "Stimule la sécrétion de glucose par le foie, contracte la vessie et stoppe/ralentit la digestion",
+                            "Diminue le métabolisme et favorise le stockage des lipides"
+                        ],
+                        correct: 1,
+                        explanation: "Le système sympathique prépare à l'action (motrice et intellectuelle) : il accélère la glycolyse (sécrétion de glucose par le foie), contracte la vessie et stoppe la digestion."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Selon le tableau des actions antagonistes du cours, quel est l'effet respectif des systèmes Parasympathique et Sympathique sur la pupille et les organes génitaux ?",
+                        options: [
+                            "Parasympathique : dilate les pupilles et permet l'érection | Sympathique : contracte les pupilles et permet l'éjaculation",
+                            "Parasympathique : contracte les pupilles et permet l'éjaculation | Sympathique : dilate les pupilles et permet l'érection",
+                            "Aucun des deux systèmes n'innerve l'œil"
+                        ],
+                        correct: 0,
+                        explanation: "Le tableau de synthèse du cours indique : Parasympathique = dilate les pupilles / permet l'érection ; Sympathique = contracte les pupilles / permet l'éjaculation."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Comment les données de l'ECG sont-elles converties avant d'être importées sur le logiciel d'analyse du SNA ?",
+                        options: [
+                            "De millisecondes (ms) en Hertz puis en millisecondes",
+                            "De millivolts en litres par minute",
+                            "De battements par heure en millimoles"
+                        ],
+                        correct: 0,
+                        explanation: "Le cours précise : ECG (en millisecondes) → conversion Hertz en milliseconde → importation sur logiciel pour séparer Lf (sympathique) et Hl (parasympathique)."
+                    },
+                    {
+                        question: "[Ch. 5 - SNA] Lors d'un suivi VFC autour d'une compétition (comparé à la data base de début de saison), que traduit une FC debout très basse à J+3 ?",
+                        options: [
+                            "Une absence totale de fatigue et un pic de forme",
+                            "Une fatigue de l'organisme entraînant l'intervention du système freinateur (parasympathique)",
+                            "Une erreur de calibrage du cardiofréquencemètre"
+                        ],
+                        correct: 1,
+                        explanation: "À J-2 la dominante est parasympathique (baisse FC), à J+2 les valeurs reviennent à la data base, et à J+3 une FC debout très basse signe la fatigue de l'organisme (système freinateur)."
+                    },
+
+                    // --- AJOUTS CH. 6 - FRÉQUENCE CARDIAQUE & ENTRAÎNEMENT ---
+                    {
+                        question: "[Ch. 6 - FC] Selon Billat (2003), à partir de quelle durée minimale d'exercice la fréquence cardiaque donne-t-elle une indication fiable du métabolisme aérobie ?",
+                        options: [
+                            "30 secondes",
+                            "Au moins 2 minutes",
+                            "10 minutes"
+                        ],
+                        correct: 1,
+                        explanation: "Billat (2003) indique que la FC donne une indication fiable de l'intensité relative pour les exercices d'au moins deux minutes."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Quelle limite majeure présente la formule théorique d'Åstrand (FCmax = 220 - âge) ?",
+                        options: [
+                            "Elle décrit assez peu la réalité, surtout au-delà de 30 ans, et présente une erreur de prédiction majeure sur le plan clinique",
+                            "Elle n'est valable que pour les sports nautiques",
+                            "Elle donne toujours une valeur inférieure à la FCrepos"
+                        ],
+                        correct: 0,
+                        explanation: "La formule d'Åstrand (1954) est peu exploitable dans le sport de haut niveau car elle décrit mal la réalité, surtout au-delà de 30 ans."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Selon Chatard, quelles sont les trois conditions indispensables pour déterminer réellement la FCmax d'un sportif ?",
+                        options: [
+                            "Mesurer au repos, le matin à jeun, une seule fois par an",
+                            "La mesurer lors d'un exercice épuisant, spécifique à la discipline, et réaliser plusieurs mesures",
+                            "Calculer la moyenne entre Åstrand et Gellish"
+                        ],
+                        correct: 1,
+                        explanation: "Chatard précise que la seule façon de connaître FCmax est de la mesurer lors d'un exercice épuisant, spécifique (tapis roulant ou ergocycle) et sur plusieurs mesures."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Comment évolue classiquement la FCmax d'un athlète sous l'effet de l'entraînement ?",
+                        options: [
+                            "Elle augmente de 10 à 15 bpm",
+                            "Elle diminue de quelques battements par minute (bpm)",
+                            "Elle reste strictement invariable toute la vie"
+                        ],
+                        correct: 1,
+                        explanation: "Classiquement, la FCmax diminue de quelques battements par minute (bpm) avec l'entraînement."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Quel signe clinique associé à une baisse de la FCrepos révèle un état de SURMENAGE imposant une mise au repos rapide ?",
+                        options: [
+                            "Une chute de la tension artérielle",
+                            "Une augmentation de la sudation nocturne",
+                            "Une hausse de la glycémie à jeun"
+                        ],
+                        correct: 0,
+                        explanation: "Une faible FCrep peut traduire un entraînement aérobie ou un surentraînement ; si cette baisse s'accompagne d'une chute de la tension artérielle, l'athlète est en surmenage."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Dans quelle fourchette Chatard observe-t-il que le stress peut faire varier la FC proche du repos sans augmentation de la demande énergétique ?",
+                        options: [
+                            "De 40 à 120 bpm",
+                            "De 60 à 75 bpm",
+                            "De 150 à 195 bpm"
+                        ],
+                        correct: 0,
+                        explanation: "Chatard observe une augmentation de la FC liée au stress particulièrement visible proche du repos où la FC peut varier de 40 à 120 bpm sans demande énergétique."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Selon Richalet, comment évolue la fréquence cardiaque en hypoxie prolongée (chronique) après acclimatation ?",
+                        options: [
+                            "Elle diminue progressivement avec l'acclimatation mais reste supérieure aux valeurs correspondantes de normoxie",
+                            "Elle devient inférieure de 20 bpm aux valeurs du niveau de la mer",
+                            "Elle continue d'augmenter de 10 % chaque semaine"
+                        ],
+                        correct: 0,
+                        explanation: "Une fois acclimatée sous 3000 m, FCrep revient proche du niveau de la mer, mais Richalet précise qu'en hypoxie prolongée elle diminue progressivement tout en restant supérieure à la normoxie."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Pourquoi l'utilisation quotidienne de la FC de réserve (Karvonen) est-elle délicate sur le terrain ?",
+                        options: [
+                            "Parce que FCrep varie beaucoup d'un jour à l'autre et sa mesure est fastidieuse (le matin avant le lever, à jeun)",
+                            "Parce que la formule de Karvonen ne tient pas compte de la FCmax",
+                            "Parce que la FC de réserve est toujours négative chez le sportif"
+                        ],
+                        correct: 0,
+                        explanation: "FCrep est beaucoup plus variable d'un jour à l'autre que FCmax et sa détermination est fastidieuse (le matin avant le lever, à jeun)."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Quel est l'intérêt de travailler selon des zones de fréquence cardiaque comme celles de Demenois ?",
+                        options: [
+                            "Absorber sans conséquence l'écart d'environ 10 bpm entre le pourcentage brut de FCmax et la formule de Karvonen",
+                            "Éviter d'utiliser un cardiofréquencemètre en compétition",
+                            "Mesurer directement la lactatémie sanguine"
+                        ],
+                        correct: 0,
+                        explanation: "L'écart entre le calcul brut (%FCmax = 160 bpm) et Karvonen (170 bpm) est de 10 bpm ; travailler par zones (Demenois) rend cette différence sans conséquence."
+                    },
+                    {
+                        question: "[Ch. 6 - FC] Sur un enregistrement en course, que signifie une chute rapide de la FC (amplitude négative) après l'échauffement, et quel est le risque à 97 % de FCmax ?",
+                        options: [
+                            "La chute de FC est un bon signe ; à 97 % de FCmax (zone rouge), le coureur doit ralentir sinon il bascule en acidose métabolique",
+                            "La chute de FC est un mauvais signe ; à 97 % de FCmax, il est en récupération aérobie",
+                            "La chute de FC indique une déshydratation ; à 97 % de FCmax, il peut accélérer indéfiniment"
+                        ],
+                        correct: 0,
+                        explanation: "Une chute de la FC entre l'échauffement et le départ (amplitude cardiaque négative) est un bon signe. À 97 % de FCmax (zone rouge), il doit ralentir pour ne pas basculer en acidose métabolique."
+                    },
+```[cite: 1]
                 ],
                 schemas: [
                     {
