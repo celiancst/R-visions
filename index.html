@@ -2058,7 +2058,7 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
             front: "[CM 7 - Déviance] Les 2 particularités de la carrière anorexique (M. Darmon, 2003)", 
             back: "1. L'entrée dans la carrière ne coïncide que rétrospectivement avec l'entrée dans la déviance (au début, l'hygiène alimentaire/sportive est perçue comme conforme).\n2. La présence du groupe déviant n'est visible qu'à la fin, au moment de l'hospitalisation." 
         },
-
+],
 
 		
     qcms: [
@@ -3157,6 +3157,10 @@ function enregistrerResultat(tauxReussite, nombreErreurs) {
                     const nombreFautes = calculerFautes(repNorm, reponseUserNorm);
                     const tolerance = repNorm.length > 6 ? 2 : 1;
                     return nombreFautes <= tolerance;
+					const total = schemaData.legendes.length;
+    const erreurs = total - score;
+    const taux = (score / total) * 100;
+    enregistrerResultat(taux, erreurs);
                 });
                 
                 if (estCorrect) {
